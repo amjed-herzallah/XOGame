@@ -1,9 +1,4 @@
-//
-//  ViewController.swift
-//  XO Game
-//
-//  Created by Muhamed Alkhatib on 20/08/2020.
-//
+
 
 import UIKit
 
